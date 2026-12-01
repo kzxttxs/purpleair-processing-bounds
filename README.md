@@ -111,4 +111,4 @@ Code is released under the MIT License. See [LICENSE](LICENSE). Data remain unde
 
 ## Citation
 
-If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided; GitHub will show a "Cite this repository" button once the file is on the default branch. A Zenodo DOI will be added here after the first archived release.
+If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided; GitHub will show a "Cite this repository" button once the file is on the default branch. Archived at Zenodo: https://doi.org/10.5281/zenodo.24724505 (version v1.0.2).
