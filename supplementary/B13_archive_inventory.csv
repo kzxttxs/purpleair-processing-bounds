@@ -1,0 +1,9 @@
+Archive or site,Period,Units,Monitor_days,Reference,Role
+"Sonoma County, California",Aug-Nov 2020,367 monitors (375 files),17849,Nearby Sebastopol station,Main decomposition
+"Camp Fire, California",Nov 2018,46 pairs,708 complete,None,External replication
+"Red Bluff, California",Jul-Aug 2018,1 pair,26,Colocated station,Switch-day check
+"Spanish Fork, Utah",Sep-Nov 2018,1 pair,64,None,Fixed-field check
+"Phoenix, Arizona",2025,5 pods,189 at South Phoenix,Colocated reference,Threshold-miss check
+"Delhi, India",Jul 2018-Dec 2019,1 site,285,BAM,Field and ALT check
+"Hamirpur, India",Mar 2020-Jan 2021,1 site,117,BAM,Field and ALT check
+"Bangalore, India",Jun 2019-Jul 2020,1 site,319,BAM,Field and ALT check

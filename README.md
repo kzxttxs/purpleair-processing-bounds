@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript:
 
->> Kang, Z., Li, J., & Song, C. *Agreement between PurpleAir fields can conceal losses from high-PM2.5 monitor-day lists: processing-robust bounds for archive reuse.* Companion code for a manuscript prepared for submission to **Environmental Pollution**.
+> Kang, Z., Li, J., & Song, C. *Agreement between PurpleAir fields can conceal losses from high-PM2.5 monitor-day lists: processing-robust bounds for archive reuse.* Companion code for a manuscript prepared for submission to **Environmental Pollution**.
 
 This repository contains the scripts used to compute the aggregate results from two public archives. It does **not** redistribute raw observations, device coordinates or the producer's subhourly notebook inputs.
 
@@ -16,8 +16,11 @@ This repository contains the scripts used to compute the aggregate results from 
 | `analysis/k_scheme.py` | Per-file minima and maxima, top-k verification curve, synthetic K=3 check and 10,000-replicate device-cluster bootstrap. |
 | `upstream/analyse_fixed_fields.py` | Provenance script for the frozen device-day table. It expects the original project layout and historical input hashes; see `upstream/protocol.md`. |
 | `expected_outputs/` | Outputs of a successful run, for comparison. |
+| `supplementary/` | Extended tables B11–B13 and the four-panel Figure 2, as CSV, PDF and PNG. |
 
 The four scripts in `analysis/` reproduce the endpoint decomposition (Table 4 and the counts behind Table 2), the file-level ambiguity curve (Figure 2 and Table B8), and the K-scheme and bootstrap results (Table B10). Table 1 and Table 3 depend on the upstream fixed-field workflow and the colocated-reference screen; the upstream script is included for provenance.
+
+The `supplementary/` directory mirrors the added supplement: a three-site India field and ALT check (B11), a five-cutoff sensitivity table for Sonoma (B12), an archive and site inventory (B13), and the four-panel Figure 2. These are derived aggregates; the raw India hourly records remain at their source archive.
 
 ## Data
 
@@ -25,6 +28,7 @@ The scripts read two public archives:
 
 - **Sonoma 2020** hourly PurpleAir and Sebastopol station records: Chunga Pizarro et al. (2024), version 1, DOI [10.5065/xq6t-v944](https://doi.org/10.5065/xq6t-v944), CC BY 4.0.
 - **2018 Camp Fire** sensor and Red Bluff station records: Delp (2019), DOI [10.17632/7symfdcmkc.1](https://doi.org/10.17632/7symfdcmkc.1).
+- **India three-site check (B11)**: Campmier et al. (2023), *Atmospheric Measurement Techniques*, 16, 4357–4374, [10.5194/amt-16-4357-2023](https://doi.org/10.5194/amt-16-4357-2023); hourly data at [10.6078/D1RQ70](https://doi.org/10.6078/D1RQ70). Only the derived daily aggregates are included in `supplementary/`.
 
 Raw observations are not redistributed here. Download them from the source archives and arrange the frozen inputs as:
 
@@ -111,4 +115,4 @@ Code is released under the MIT License. See [LICENSE](LICENSE). Data remain unde
 
 ## Citation
 
-If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided; GitHub will show a "Cite this repository" button once the file is on the default branch. Archived at Zenodo: https://doi.org/10.5281/zenodo.24724505 (version v1.0.2).
+If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided; GitHub will show a "Cite this repository" button once the file is on the default branch. Archived at Zenodo: https://doi.org/10.5281/zenodo.24724505 (version v1.0.2). The `supplementary/` aggregates were added after that archive; the archived analysis code and its expected outputs remain v1.0.2.
