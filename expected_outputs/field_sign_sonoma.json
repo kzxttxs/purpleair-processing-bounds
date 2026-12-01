@@ -1,0 +1,101 @@
+{
+  "raw_files": 375,
+  "files_with_high_hours": 357,
+  "files_all_high_h1_gt_h2": 356,
+  "files_min_fraction": 0.9949,
+  "high_hours_total": 89560,
+  "high_hours_h1_gt_h2": 89559,
+  "high_hours_pct": 99.999,
+  "hourly_by_level": [
+    {
+      "level": "(0.0, 5.0]",
+      "hours": 133748,
+      "h1_gt_h2_pct": 2.181,
+      "median_diff": 0.0
+    },
+    {
+      "level": "(5.0, 10.0]",
+      "hours": 110882,
+      "h1_gt_h2_pct": 2.75,
+      "median_diff": 0.0
+    },
+    {
+      "level": "(10.0, 20.0]",
+      "hours": 89226,
+      "h1_gt_h2_pct": 8.307,
+      "median_diff": 0.0
+    },
+    {
+      "level": "(20.0, 40.0]",
+      "hours": 62472,
+      "h1_gt_h2_pct": 83.433,
+      "median_diff": 0.313
+    },
+    {
+      "level": "(40.0, 80.0]",
+      "hours": 42728,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 11.651
+    },
+    {
+      "level": "(80.0, 160.0]",
+      "hours": 26828,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 38.305
+    },
+    {
+      "level": "(160.0, 1000000000.0]",
+      "hours": 20003,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 78.719
+    }
+  ],
+  "daily_initially_high": 16532,
+  "daily_initially_high_h1_gt_h2": 12619,
+  "daily_initially_high_h1_lt_h2": 154,
+  "daily_initially_high_equal": 3759,
+  "daily_by_level": [
+    {
+      "level": "(0.0, 5.0]",
+      "days": 1972,
+      "h1_gt_h2_pct": 49.85,
+      "median_diff": 0.0
+    },
+    {
+      "level": "(5.0, 10.0]",
+      "days": 4760,
+      "h1_gt_h2_pct": 49.98,
+      "median_diff": 0.0
+    },
+    {
+      "level": "(10.0, 20.0]",
+      "days": 3115,
+      "h1_gt_h2_pct": 82.57,
+      "median_diff": 0.011
+    },
+    {
+      "level": "(20.0, 40.0]",
+      "days": 3020,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 2.232
+    },
+    {
+      "level": "(40.0, 80.0]",
+      "days": 1890,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 13.629
+    },
+    {
+      "level": "(80.0, 160.0]",
+      "days": 1109,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 38.162
+    },
+    {
+      "level": "(160.0, 1000000000.0]",
+      "days": 666,
+      "h1_gt_h2_pct": 100.0,
+      "median_diff": 74.348
+    }
+  ]
+}

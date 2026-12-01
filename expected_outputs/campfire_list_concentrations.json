@@ -1,0 +1,148 @@
+{
+  "certain_retained": {
+    "n": 195,
+    "cf_H1": {
+      "min": 81.515,
+      "median": 111.121,
+      "max": 218.039
+    },
+    "atm_H2": {
+      "min": 81.674,
+      "median": 111.113,
+      "max": 250.176
+    },
+    "atm_H1": {
+      "min": 122.651,
+      "median": 179.987,
+      "max": 429.613
+    },
+    "cf_H2": {
+      "min": 55.718,
+      "median": 74.598,
+      "max": 142.703
+    },
+    "H1": {
+      "min": 147.937,
+      "median": 207.471,
+      "max": 403.942
+    },
+    "H2": {
+      "min": 98.571,
+      "median": 137.386,
+      "max": 268.502
+    }
+  },
+  "label_error": {
+    "n": 77,
+    "cf_H1": {
+      "min": 55.595,
+      "median": 66.805,
+      "max": 81.923
+    },
+    "atm_H2": {
+      "min": 55.507,
+      "median": 66.308,
+      "max": 81.221
+    },
+    "atm_H1": {
+      "min": 81.278,
+      "median": 99.652,
+      "max": 125.342
+    },
+    "cf_H2": {
+      "min": 37.457,
+      "median": 45.134,
+      "max": 54.94
+    },
+    "H1": {
+      "min": 99.123,
+      "median": 124.299,
+      "max": 153.147
+    },
+    "H2": {
+      "min": 68.378,
+      "median": 82.471,
+      "max": 101.205
+    }
+  },
+  "true_losses": {
+    "n": 22,
+    "cf_H1": {
+      "min": 43.108,
+      "median": 51.889,
+      "max": 55.457
+    },
+    "atm_H2": {
+      "min": 43.435,
+      "median": 52.985,
+      "max": 57.369
+    },
+    "atm_H1": {
+      "min": 63.197,
+      "median": 76.804,
+      "max": 82.676
+    },
+    "cf_H2": {
+      "min": 30.137,
+      "median": 35.774,
+      "max": 40.069
+    },
+    "H1": {
+      "min": 80.527,
+      "median": 95.653,
+      "max": 101.19
+    },
+    "H2": {
+      "min": 55.774,
+      "median": 65.252,
+      "max": 69.027
+    }
+  },
+  "joint_exits": {
+    "n": 17,
+    "cf_H1": {
+      "min": 43.108,
+      "median": 50.55,
+      "max": 55.457
+    },
+    "atm_H2": {
+      "min": 43.435,
+      "median": 51.083,
+      "max": 55.311
+    },
+    "atm_H1": {
+      "min": 63.197,
+      "median": 75.108,
+      "max": 82.676
+    },
+    "cf_H2": {
+      "min": 30.137,
+      "median": 34.534,
+      "max": 39.562
+    },
+    "H1": {
+      "min": 80.527,
+      "median": 93.731,
+      "max": 101.19
+    },
+    "H2": {
+      "min": 55.774,
+      "median": 63.165,
+      "max": 67.515
+    }
+  },
+  "counts": {
+    "initially_high": 294,
+    "corrected_retained": 272,
+    "label_retained": 195,
+    "label_error": 77,
+    "true_losses": 22,
+    "joint_exits": 17,
+    "one_sided_exits": 5,
+    "joint_exits_labels": 0,
+    "one_sided_exits_labels": 99
+  },
+  "hourly_sign": {
+    "note": "see field_sign_2018.json"
+  }
+}

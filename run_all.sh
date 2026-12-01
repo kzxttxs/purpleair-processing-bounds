@@ -7,6 +7,11 @@ if [[ -z "${PURPLEAIR_DATA:-}" ]]; then
   exit 1
 fi
 
+python analysis/field_sign_sonoma.py
+python analysis/field_sign_2018.py
+python analysis/sonoma_list_concentrations.py
+python analysis/campfire_list_concentrations.py
+python analysis/trigger_proxy.py
 python analysis/sonoma_robust.py
 python analysis/campfire_robust.py
 python analysis/file_ambiguity.py

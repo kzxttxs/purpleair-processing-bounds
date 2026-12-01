@@ -1,0 +1,82 @@
+{
+  "raw_files": 375,
+  "daily_sids": 367,
+  "daily_rows": 17849,
+  "initial_both": 1803,
+  "bound_low": 728,
+  "bound_high": 1456,
+  "sensitivity": {
+    "threshold_30": {
+      "flagged_files_all": 2,
+      "flagged_files_with_initial_high": 2,
+      "unflagged_files_with_initial_high": 262,
+      "initial_high_in_flagged_files": 15,
+      "initial_high_in_unflagged_files": 1788,
+      "implied_retained": 732,
+      "implied_lost": 1071,
+      "implied_retained_pct": 40.6,
+      "implied_lost_pct": 59.4,
+      "distance_to_low": 4,
+      "distance_to_high": 724
+    },
+    "threshold_40": {
+      "flagged_files_all": 1,
+      "flagged_files_with_initial_high": 1,
+      "unflagged_files_with_initial_high": 263,
+      "initial_high_in_flagged_files": 3,
+      "initial_high_in_unflagged_files": 1800,
+      "implied_retained": 729,
+      "implied_lost": 1074,
+      "implied_retained_pct": 40.43,
+      "implied_lost_pct": 59.57,
+      "distance_to_low": 1,
+      "distance_to_high": 727
+    },
+    "threshold_50": {
+      "flagged_files_all": 0,
+      "flagged_files_with_initial_high": 0,
+      "unflagged_files_with_initial_high": 264,
+      "initial_high_in_flagged_files": 0,
+      "initial_high_in_unflagged_files": 1803,
+      "implied_retained": 728,
+      "implied_lost": 1075,
+      "implied_retained_pct": 40.38,
+      "implied_lost_pct": 59.62,
+      "distance_to_low": 0,
+      "distance_to_high": 728
+    },
+    "threshold_60": {
+      "flagged_files_all": 0,
+      "flagged_files_with_initial_high": 0,
+      "unflagged_files_with_initial_high": 264,
+      "initial_high_in_flagged_files": 0,
+      "initial_high_in_unflagged_files": 1803,
+      "implied_retained": 728,
+      "implied_lost": 1075,
+      "implied_retained_pct": 40.38,
+      "implied_lost_pct": 59.62,
+      "distance_to_low": 0,
+      "distance_to_high": 728
+    }
+  },
+  "primary": {
+    "threshold": 40,
+    "resolution": "hourly channel-A",
+    "flagged_files_all": 1,
+    "flagged_share_all_pct": 0.27,
+    "flagged_files_with_initial_high": 1,
+    "initial_high_files": 264,
+    "initial_high_in_flagged_files": 3,
+    "initial_high_in_unflagged_files": 1800,
+    "implied_retained": 729,
+    "implied_lost": 1074,
+    "ambiguous_days_total": 728,
+    "ambiguous_days_in_flagged_files": 1,
+    "ambiguous_days_in_unflagged_files": 727,
+    "bounds": [
+      728,
+      1456
+    ],
+    "note": "Flagged files use exchange; unflagged files use label-following. This is an hourly proxy, not the producer's exact subhourly trigger."
+  }
+}
