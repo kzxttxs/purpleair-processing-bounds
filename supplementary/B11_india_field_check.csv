@@ -1,0 +1,4 @@
+site,start,end,days,disagreement_n,disagreement_pct,both_high,cf1_only,atm_only,alt_atm_ratio,alt_cf1_ratio,alt_high,bam_high,mae_atm,mae_cf1
+Delhi,2018-07-24,2019-12-11,285,157,55.09,174,44,0,0.206,0.15,0,205,23.78,61.52
+Hamirpur,2020-03-23,2021-01-08,117,44,37.61,23,18,0,0.226,0.185,0,13,11.89,27.86
+Bangalore,2019-06-22,2020-07-30,319,85,26.65,10,52,0,0.233,0.205,0,3,6.33,13.07
