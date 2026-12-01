@@ -1,0 +1,33 @@
+{
+  "source": "network_daily.csv",
+  "source_sha256": "44dfcaf8f0b1d8c17b7c038580700463524727b5f9770de3c6ff6eaf89758c85",
+  "n": 17849,
+  "devices": 367,
+  "dates": 97,
+  "initial_both": 1803,
+  "exchange_both": 1456,
+  "label_both": 728,
+  "cells": {
+    "ex_both_lb_both": 728,
+    "ex_both_lb_not": 728,
+    "ex_not_lb_both": 0,
+    "ex_not_lb_not": 347
+  },
+  "certain_high": 728,
+  "processing_dependent": 728,
+  "certain_lost": 347,
+  "list_bounds": [
+    728,
+    1456
+  ],
+  "loss_bounds": [
+    347,
+    1075
+  ],
+  "shares_pct": {
+    "certain_high": 40.38,
+    "processing_dependent": 40.38,
+    "certain_lost": 19.25
+  },
+  "check_sum": 1803
+}

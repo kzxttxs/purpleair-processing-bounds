@@ -1,0 +1,130 @@
+{
+  "definition": "For schemes k=1..K, L_k(f) is the set retained in file f; an assignment chooses one scheme per file.",
+  "sharp_count_bounds": "sum_f min_k |L_k(f)| <= |L(s)| <= sum_f max_k |L_k(f)|",
+  "source_sha256": "44dfcaf8f0b1d8c17b7c038580700463524727b5f9770de3c6ff6eaf89758c85",
+  "sonoma": {
+    "files": 264,
+    "sum_min": 728,
+    "sum_max": 1456,
+    "topk": [
+      {
+        "k": 10,
+        "removed": 83,
+        "remaining_width": 645,
+        "share_removed_pct": 11.4
+      },
+      {
+        "k": 25,
+        "removed": 175,
+        "remaining_width": 553,
+        "share_removed_pct": 24.04
+      },
+      {
+        "k": 50,
+        "removed": 300,
+        "remaining_width": 428,
+        "share_removed_pct": 41.21
+      },
+      {
+        "k": 66,
+        "removed": 364,
+        "remaining_width": 364,
+        "share_removed_pct": 50.0
+      }
+    ],
+    "bootstrap": {
+      "files": 264,
+      "reps": 10000,
+      "lower": {
+        "estimate": 728,
+        "ci95": [
+          661.0,
+          794.0
+        ],
+        "mean": 727.5,
+        "sd": 34.1
+      },
+      "upper": {
+        "estimate": 1456,
+        "ci95": [
+          1342.0,
+          1568.0
+        ],
+        "mean": 1455.6,
+        "sd": 57.9
+      },
+      "width": {
+        "estimate": 728,
+        "ci95": [
+          665.0,
+          795.0
+        ],
+        "mean": 728.1,
+        "sd": 33.7
+      }
+    }
+  },
+  "camp_fire": {
+    "files": 43,
+    "sum_min": 195,
+    "sum_max": 272,
+    "topk": [
+      {
+        "k": 5,
+        "removed": 18,
+        "remaining_width": 59,
+        "share_removed_pct": 23.38
+      },
+      {
+        "k": 10,
+        "removed": 33,
+        "remaining_width": 44,
+        "share_removed_pct": 42.86
+      },
+      {
+        "k": 12,
+        "removed": 39,
+        "remaining_width": 38,
+        "share_removed_pct": 50.65
+      }
+    ],
+    "bootstrap": {
+      "files": 43,
+      "reps": 10000,
+      "lower": {
+        "estimate": 195,
+        "ci95": [
+          157.0,
+          232.0
+        ],
+        "mean": 195.0,
+        "sd": 19.2
+      },
+      "upper": {
+        "estimate": 272,
+        "ci95": [
+          227.0,
+          314.0
+        ],
+        "mean": 272.0,
+        "sd": 22.4
+      },
+      "width": {
+        "estimate": 77,
+        "ci95": [
+          62.0,
+          92.0
+        ],
+        "mean": 77.0,
+        "sd": 7.7
+      }
+    }
+  },
+  "k3_check": {
+    "lower_sharp": 2,
+    "upper_sharp": 4,
+    "C_size": 0,
+    "P_size": 4,
+    "note": "sharp count interval is [2,4]; set bounds are [0,4]"
+  }
+}

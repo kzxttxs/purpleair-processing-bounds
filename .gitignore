@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data (never commit raw observations or device coordinates)
+data/
+
+# Generated analysis outputs (expected outputs live in expected_outputs/)
+analysis/*.json
+analysis/*.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

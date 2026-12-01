@@ -1,0 +1,43 @@
+{
+  "definition": "A_f = E_f symmetric difference L_f; D = disjoint union of A_f",
+  "note": "Aggregate file-level distribution only; no device identifiers.",
+  "sonoma": {
+    "source": "network_daily.csv",
+    "source_sha256": "44dfcaf8f0b1d8c17b7c038580700463524727b5f9770de3c6ff6eaf89758c85",
+    "files_initial": 264,
+    "files_ambiguous": 229,
+    "ambiguous_days": 728,
+    "median": 2.0,
+    "max": 11,
+    "top10_days": 83,
+    "top10_share_pct": 11.4,
+    "files_for_50pct": 66,
+    "bins": {
+      "0": 35,
+      "1": 45,
+      "2": 53,
+      "3-5": 104,
+      "6-10": 26,
+      "11+": 1
+    }
+  },
+  "camp_fire": {
+    "source": "external_replication_2018 hashed raw archive",
+    "files_initial": 43,
+    "files_ambiguous": 37,
+    "ambiguous_days": 77,
+    "median": 2.0,
+    "max": 4,
+    "top10_days": 33,
+    "top10_share_pct": 42.86,
+    "files_for_50pct": 12,
+    "bins": {
+      "0": 6,
+      "1": 14,
+      "2": 9,
+      "3-5": 14,
+      "6-10": 0,
+      "11+": 0
+    }
+  }
+}

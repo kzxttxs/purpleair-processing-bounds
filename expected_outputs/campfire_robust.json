@@ -1,0 +1,46 @@
+{
+  "source": "external_replication_2018/inputs_private (hashed raw archive)",
+  "region": "Camp_CA",
+  "local_window": [
+    "2018-11-01",
+    "2018-11-30"
+  ],
+  "coverage": "complete local civil day",
+  "pairs": 46,
+  "N": 708,
+  "initial_both": 294,
+  "cells": {
+    "ex_both_lb_both": 195,
+    "ex_both_lb_not": 77,
+    "ex_not_lb_both": 0,
+    "ex_not_lb_not": 22
+  },
+  "exchange_both": 272,
+  "label_both": 195,
+  "certain_high": 195,
+  "processing_dependent": 77,
+  "certain_lost": 22,
+  "list_bounds": [
+    195,
+    272
+  ],
+  "loss_bounds": [
+    22,
+    99
+  ],
+  "joint_fall_exchange": 17,
+  "devices_initial_both": 43,
+  "dates_initial_both": 12,
+  "devices_joint_fall": 14,
+  "dates_joint_fall": 4,
+  "shares_pct": {
+    "certain_high": 66.33,
+    "processing_dependent": 26.19,
+    "certain_lost": 7.48
+  },
+  "software": {
+    "python": "3.11.9",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6"
+  }
+}
