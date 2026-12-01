@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript:
 
-> Kang, Z., Li, J., & Song, C. *Agreement between PurpleAir fields can conceal losses from high-PM2.5 monitor-day lists: processing-robust bounds for archive reuse.* Manuscript under review at **Environmental Pollution**.
+>> Kang, Z., Li, J., & Song, C. *Agreement between PurpleAir fields can conceal losses from high-PM2.5 monitor-day lists: processing-robust bounds for archive reuse.* Companion code for a manuscript prepared for submission to **Environmental Pollution**.
 
 This repository contains the scripts used to compute the aggregate results from two public archives. It does **not** redistribute raw observations, device coordinates or the producer's subhourly notebook inputs.
 
