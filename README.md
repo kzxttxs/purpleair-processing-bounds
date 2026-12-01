@@ -134,4 +134,4 @@ Code is released under the MIT License. See [LICENSE](LICENSE). Data remain unde
 
 ## Citation
 
-If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided. The version described here is release v1.1.0 (https://github.com/kzxttxs/purpleair-processing-bounds/releases/tag/v1.1.0). Archived at Zenodo: https://doi.org/10.5281/zenodo.24724505 (v1.0.2, which contains the endpoint, file-ambiguity and bootstrap scripts); release v1.1.0 adds the field-sign, list-consequence and trigger-proxy scripts, also provided as Supplementary File 3.
+If you use this code, please cite the article above and this repository. A `CITATION.cff` file is provided. The version described here is release v1.1.0 (https://github.com/kzxttxs/purpleair-processing-bounds/releases/tag/v1.1.0), archived at Zenodo: https://doi.org/10.5281/zenodo.24727955 (v1.1.0, with all analysis scripts). The earlier v1.0.2 archive is at https://doi.org/10.5281/zenodo.24724505.
