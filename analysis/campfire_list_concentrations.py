@@ -93,7 +93,9 @@ assert (d.ex & ~d.lb & d.lb).sum() == 0
 
 def desc(z, name):
     out = {"n": int(len(z))}
-    for c in ["cf_H1", "atm_H2", "atm_H1", "cf_H2", "H1", "H2"]:
+    z = z.copy()
+    z["mincorr"] = z[["cf_H1", "atm_H2"]].min(axis=1)
+    for c in ["mincorr", "cf_H1", "atm_H2", "atm_H1", "cf_H2", "H1", "H2"]:
         out[c] = {
             "min": round(float(z[c].min()), 3),
             "median": round(float(z[c].median()), 3),

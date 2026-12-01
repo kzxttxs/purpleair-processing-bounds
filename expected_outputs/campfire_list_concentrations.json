@@ -1,6 +1,11 @@
 {
   "certain_retained": {
     "n": 195,
+    "mincorr": {
+      "min": 81.515,
+      "median": 110.79,
+      "max": 218.039
+    },
     "cf_H1": {
       "min": 81.515,
       "median": 111.121,
@@ -34,6 +39,11 @@
   },
   "label_error": {
     "n": 77,
+    "mincorr": {
+      "min": 55.507,
+      "median": 66.308,
+      "max": 81.221
+    },
     "cf_H1": {
       "min": 55.595,
       "median": 66.805,
@@ -67,6 +77,11 @@
   },
   "true_losses": {
     "n": 22,
+    "mincorr": {
+      "min": 43.108,
+      "median": 51.889,
+      "max": 55.353
+    },
     "cf_H1": {
       "min": 43.108,
       "median": 51.889,
@@ -100,6 +115,11 @@
   },
   "joint_exits": {
     "n": 17,
+    "mincorr": {
+      "min": 43.108,
+      "median": 50.55,
+      "max": 55.311
+    },
     "cf_H1": {
       "min": 43.108,
       "median": 50.55,
