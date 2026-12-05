@@ -13,7 +13,14 @@ authors:
 version: 1.1.0
 date-released: 2026-12-02
 license: MIT
-doi: "10.5281/zenodo.24727955"
+doi: "10.5281/zenodo.24728283"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24724504"
+    description: "Concept DOI, resolves to the latest archived version"
+  - type: doi
+    value: "10.5281/zenodo.24724505"
+    description: "Zenodo archive of v1.0.2 (endpoint, file-ambiguity and bootstrap scripts)"
 repository-code: "https://github.com/kzxttxs/purpleair-processing-bounds"
 url: "https://github.com/kzxttxs/purpleair-processing-bounds"
 keywords:
