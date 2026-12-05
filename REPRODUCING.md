@@ -10,7 +10,7 @@ python analysis/field_sign_sonoma.py
 
 Reads the original root-level CSVs in `SONOMA_RAW` and the frozen daily table. Writes `analysis/field_sign_sonoma.json` and `analysis/field_sign_sonoma_files.csv`.
 
-Expected: 89,560 high hours, 89,559 with H1 > H2; 357 files with high hours, 356 at 100%, one at 99.49%; daily medians 2.2, 13.6, 38.2 and 74.3 ug/m3 in the 20–40, 40–80, 80–160 and >160 bins. Supports Table 1, Figure 2 and B14.
+Expected: 89,560 high hours, 89,559 with H1 > H2; 357 files with high hours, 356 at 100%, one at 99.49%; daily medians 2.2, 13.6, 38.2 and 74.3 ug/m3 in the 20–40, 40–80, 80–160 and >160 bins. Supports Table 1, Figure 1 and B14.
 
 ## 2. Field-sign diagnostic, Camp Fire
 
@@ -20,7 +20,7 @@ python analysis/field_sign_2018.py
 
 Imports `analyse.py` from `CAMP_ARCHIVE` and writes `analysis/field_sign_2018.json`.
 
-Expected: 10,136 high hours, all with H1 > H2; 45 files, all at 100%; 819 initially high days (733 H1 > H2, 0 H1 < H2, 86 ties). Supports Table 1, Figure 2 and B14.
+Expected: 10,136 high hours, all with H1 > H2; 45 files, all at 100%; 819 days with both daily means at or above 3 ug/m3 (733 H1 > H2, 0 H1 < H2, 86 ties). Supports Table 1, Figure 1 and B14.
 
 ## 3. Sonoma list consequences
 
@@ -30,7 +30,7 @@ python analysis/sonoma_list_concentrations.py
 
 Reads `network_daily.csv` and writes `analysis/sonoma_list_concentrations.json`.
 
-Expected: 1,803 initially high; exchange 1,456 retained, 347 lost (323 joint, 24 one-sided); labels 728 retained, 1,075 lost; 728 label-error days at 55.5–89.1 ug/m3 (median 67.4). Supports Table 2, Table 3, Figure 3 and B15.
+Expected: 1,803 initially high; exchange 1,456 retained, 347 lost (323 joint, 24 one-sided); labels 728 retained, 1,075 lost; 728 label-error days at 55.5–89.1 ug/m3 (median 67.4). Supports Table 2, Table 3, Figure 2 and B15.
 
 ## 4. Camp Fire list consequences
 
@@ -40,7 +40,7 @@ python analysis/campfire_list_concentrations.py
 
 Rebuilds the 294 complete days from the hashed archive and writes `analysis/campfire_list_concentrations.json`.
 
-Expected: exchange 272 retained, 22 lost (17 joint, 5 one-sided); labels 195 retained, 99 lost; 77 label-error days at 55.5–81.2 ug/m3 (median 66.3). Supports Table 2, Table 3, Figure 3 and B15.
+Expected: exchange 272 retained, 22 lost (17 joint, 5 one-sided); labels 195 retained, 99 lost; 77 label-error days at 55.5–81.2 ug/m3 (median 66.3). Supports Table 2, Table 3, Figure 2 and B15.
 
 ## 5. Producer trigger proxy
 

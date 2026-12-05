@@ -22,11 +22,11 @@ This repository contains the scripts used to compute the aggregate results from 
 | `upstream/analyse_fixed_fields.py` | Provenance script for the frozen device-day table. It expects the original project layout and historical input hashes; see `upstream/protocol.md`. |
 | `upstream/analyse_2018.py` | Copy of the upstream 2018 helper imported by `field_sign_2018.py` and `campfire_list_concentrations.py`; place it as `analyse.py` in `CAMP_ARCHIVE`. |
 | `expected_outputs/` | Outputs of a successful run, for comparison. |
-| `supplementary/` | Extended tables B11–B13 and the R48.5 Figure 2 and Figure 3, as PDF and PNG. |
+| `supplementary/` | Extended tables B11–B13 and the two manuscript figures, as PDF and PNG (files keep the earlier Figure_2/Figure_3 names). |
 
-The five new `analysis/` scripts reproduce the field-sign diagnostic (Table 1, Figure 2, B14), the list consequences (Table 2, Figure 3, B15) and the trigger proxy (B16). The four earlier scripts reproduce the endpoint decomposition, the file-level ambiguity curve and the K-scheme and bootstrap results that remain in Supplementary Files 1 and 2.
+The five new `analysis/` scripts reproduce the field-sign diagnostic (Table 1, Figure 1, B14), the list consequences (Table 2, Figure 2, B15) and the trigger proxy (B16). The four earlier scripts reproduce the endpoint decomposition, the file-level ambiguity curve and the K-scheme and bootstrap results that remain in Supplementary Files 1 and 2.
 
-The `supplementary/` directory mirrors the added supplement: a three-site India field and ALT check (B11), a five-cutoff sensitivity table for Sonoma (B12), an archive and site inventory (B13), and Figures 2–3. These are derived aggregates; the raw India hourly records remain at their source archive.
+The `supplementary/` directory mirrors the added supplement: a three-site India field and ALT check (B11), a five-cutoff sensitivity table for Sonoma (B12), an archive and site inventory (B13), and the two manuscript figures (files named Figure_2 and Figure_3 under the earlier numbering). These are derived aggregates; the raw India hourly records remain at their source archive.
 
 ## Data
 
